@@ -60,8 +60,8 @@
       artwork.dataset.focus = button.dataset.factor;
       document.querySelectorAll('.factor-node').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
       const [heading,description] = captions[button.dataset.factor];
-      document.querySelector('.factor-caption strong').textContent = heading;
-      document.querySelector('.factor-caption p').textContent = description;
+      document.querySelector('.factor-description strong').textContent = heading;
+      document.querySelector('.factor-description p').textContent = description;
     });
   });
 
