@@ -19,7 +19,7 @@
     const open = menuButton.getAttribute('aria-expanded') !== 'true';
     menuButton.setAttribute('aria-expanded', String(open));
     navigation.classList.toggle('open', open);
-    menuButton.querySelector('[aria-hidden="true"]').textContent = open ? '−' : '+';
+    menuButton.querySelector('.menu-indicator').textContent = open ? '−' : '+';
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
